@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Rutinas de entrenamiento de Urban Steps: breaking, hip hop y preparación física.">
+  <title>Urban Steps | Tu entrenamiento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Urban Steps, inicio">
+      <span class="brand-mark">US</span>
+      <span>URBAN <b>STEPS</b><small>BREAKING · HIP HOP · MOVIMIENTO</small></span>
+    </a>
+    <span class="top-tag">ENTRENAMIENTO</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> CRECE · PRACTICA · EVOLUCIONA</p>
+        <h1>Tu siguiente<br><em>movimiento</em><br>empieza aquí.</h1>
+        <p class="hero-text">Consulta tu rutina, aprende cada ejercicio y avanza a tu propio ritmo.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-stamp">MOVE<br>WITH<br>CONTROL</div>
+        <div class="hero-number">01</div>
+        <div class="hero-line"></div>
+      </div>
+    </section>
+
+    <section class="lookup panel">
+      <div>
+        <p class="eyebrow dark">ÁREA DE ESTUDIANTES</p>
+        <h2>Encuentra tu rutina</h2>
+        <p class="muted">Escribe el nombre con el que está registrado el estudiante.</p>
+      </div>
+      <form id="search-form" class="search-form">
+        <label class="sr-only" for="student-search">Nombre del estudiante</label>
+        <div class="search-field">
+          <span aria-hidden="true">⌕</span>
+          <input id="student-search" type="search" placeholder="Ej. Hazell, Miguel, Felipe..." autocomplete="off">
+          <button type="submit">Buscar <span>→</span></button>
+        </div>
+        <div id="suggestions" class="suggestions" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section id="routine-area" class="routine-area" aria-live="polite">
+      <div class="empty-state panel">
+        <div class="empty-icon">✳</div>
+        <h2>¿Listo para entrenar?</h2>
+        <p>Busca tu nombre para ver los ejercicios, las repeticiones y las demostraciones.</p>
+      </div>
+    </section>
+
+    <section class="notice">
+      <span class="notice-icon">!</span>
+      <p><b>Entrena con cuidado.</b> Respeta los descansos, realiza los movimientos con buena técnica y detente si sientes dolor. Los niños pequeños deben entrenar acompañados por un adulto y con supervisión del profesor.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">URBAN <b>STEPS</b></div>
+    <p>La disciplina se construye movimiento a movimiento.</p>
+    <small>© <span id="year"></span> Urban Steps · Breaking & Hip Hop</small>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
